@@ -176,12 +176,12 @@ npm run dev
 | Pending Withdrawal | 2 | 提取资金、空提取检查 |
 | View Functions | 4 | 查询项目、分页、状态过滤 |
 
-**总计：35 个测试用例**
+**总计：36 个测试用例**
 
 ### 6.2 测试执行结果
 
 ```
-✓ Project Creation: 6 passing
+✓ Project Creation: 7 passing
 ✓ Donation: 7 passing
 ✓ Early Donor: 3 passing
 ✓ Claim Reward: 5 passing
@@ -190,7 +190,7 @@ npm run dev
 ✓ Pending Withdrawal: 2 passing
 ✓ View Functions: 4 passing
 
-35 passing (2.3s)
+36 passing (2.3s)
 ```
 
 ---
@@ -202,7 +202,7 @@ npm run dev
 1. **Solidity 开发**：掌握了智能合约的数据结构设计、事件机制、modifier 使用
 2. **安全实践**：理解了重入攻击原理及 Pull Pattern 的防御方案
 3. **前端集成**：学会了使用 viem 库与以太坊网络交互
-4. **测试驱动**：通过 35 个测试用例确保合约逻辑的正确性
+4. **测试驱动**：通过 36 个测试用例确保合约逻辑的正确性
 
 ### 7.2 遇到的问题及解决方案
 
